@@ -1,4 +1,4 @@
 ## Índice
 
-- [Instalação](/Instalação)
-- [Uso](/Uso)
+- [Instalação](Instalação)
+- [Uso](Uso)
