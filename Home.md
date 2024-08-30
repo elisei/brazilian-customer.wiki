@@ -1,1 +1,4 @@
-Welcome to the brazilian-customer wiki!
+## Índice
+
+- [Instalação](/Instalação)
+- [Uso](/Uso)
