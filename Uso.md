@@ -25,7 +25,6 @@ Após terminar recomendamos você rodar a indexação:
 
 `bin/magento indexer:reindex`
 
-# Corrigir Endereços de clientes
 
 ## Confira as alterações
 Dois arquivos serão criados, na pasta var/export/O2TI, são eles:
@@ -35,7 +34,8 @@ customer-errors.csv
 O arquivo "changes" é destinada a todas as alterações realizadas com sucesso.
 Já o arquivo "erros" registra todos casos de erro de validação.
 
-
+# Corrigir Endereços de clientes
+Bin destinada a formatar e corrigir endereços, além de e copiar valores do taxvat (quando existir) para vat_id.
 
 ## Rodando
 
